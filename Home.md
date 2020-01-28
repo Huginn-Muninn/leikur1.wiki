@@ -1,6 +1,6 @@
 Welcome to the leikur1 wiki!
 
-Myndband: https://youtu.be/JfvmYwUZKqA
+Myndband: https://www.youtube.com/watch?v=s4Uh-EDwRfA
 
 Spurningar:
 1. Hvað er leikjavél?
